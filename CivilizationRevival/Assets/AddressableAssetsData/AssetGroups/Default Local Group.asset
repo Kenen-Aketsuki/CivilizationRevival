@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 0e6ce41ab4e418849820af4134be62a1
+  m_SerializeEntries:
+  - m_GUID: 5aabbd31117da624b8ed466548ebf52b
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_Hill.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: d123bd7d7e49bfd428ef211e05af5332
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_Mountain.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: bff0dbef7ab2dc44d951855856f209cb
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_Plain.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 76b4c70323d32154cb163909a9ab77a2
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_Plateau.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: fd941b5818d124643b5da681dc523d1c
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_River.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 111f0f93600bac541b5b5531498b21d5
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_WaterDeep.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 9b302b4ec8bc4254fa09a106aed56c2b
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/LS_WaterShallow.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: abf2456935a011640a88cd347fb98eb0
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/PC_Desert.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 129d435c099196046899bf9dfc24f468
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/PC_Forest.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6e300011555ed5647a6efe5966d4b9dd
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/PC_Grass.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 291e0f1fad37daa4ca62f01a192ddb24
+    m_Address: Assets/GameAssets/Cfgs/TerrainCfg/PC_LackTree.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 6f8ce3dc666202e42b51c1baed96fdf6
+    m_Address: Assets/GameAssets/Textures/DefaultGround/Default_Core.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 08de6cf4ebc845149811df930766dc94
+    m_Address: Assets/GameAssets/Textures/Piece/DefaultPiece.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: da35a37a8ca50164cacd398ef887411e
+    m_Address: Assets/GameAssets/Textures/Piece/Infentry.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 4d94acba90bf7d44b94ca6e3a1e7683e
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/Facility/Road/0.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3f88a600b02333c419b181d96a22d040
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/Facility/Road/1.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3443d437cbc5f6c4789d27912ccb219d
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/Facility/Road/2.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: f996e1fb70797294a9513b506183ceea
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/Facility/Road/3.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 2ef44b426ffd7ac47a6fe2d4b8abd44f
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/Facility/Road/4.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 7bf8cf49b79676f41b792fb9d229139e
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/Facility/Road/5.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e9376b4be238df84aa50508be4bb38ae
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/LandShape/LS_Hill.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 47d3a94daf33ab6419ca6a72871a2a19
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/LandShape/LS_Mountain.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: eefc2b2775e1d9f47b7421d517ef2780
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/LandShape/LS_Plain.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 25032d96947b04c4b9c5aedff5bb815f
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/LandShape/LS_Plateau.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 1c236a7b3f640cd47833b17268293a19
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/LandShape/LS_WaterDeep.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: deeff544b462c8c4db6d8c3750e396e1
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/LandShape/LS_WaterShallow.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: e8feb3918914beb4695db97edce02e2d
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/PlantCover/PC_Desert.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 92daa6130f2f91e4192e341607d09f50
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/PlantCover/PC_Forest.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 1dc5fecd8b9f760418e36d4308780f20
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/PlantCover/PC_Grass.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 95b70eab6f594dc418a3f152a98ac9cc
+    m_Address: Assets/GameAssets/Textures/TempZone/MoveRange.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 3168994201be3144a87e42e3c73c5232
+    m_Address: Assets/GameAssets/Textures/TerrainTiles/select_sign.png
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  - m_GUID: 9987abb6e65a9b249bd294ae2d64b912
+    m_Address: Assets/GameAssets/Cfgs/ValuePipelineCfg/ValuePipeLineCfg.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: de05fb3f1e979384bb52df75efbfbc67, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 00fa680660410eb4fab5577ae08f5b33, type: 2}
+    - {fileID: 11400000, guid: 33c7947a7d3ba8e45bd12252acd15e18, type: 2}

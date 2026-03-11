@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PieceInfo SYSTEM "../../TemplatePack/Pieces/PieceInfo.dtd">
+<!-- 伪军 -->
+<PieceInfo>
+    <Piece Id="PUP-01" Icon="InfantryCompany">
+        <Name>日伪一连</Name>
+        <UnitName>PUP.</UnitName>
+        <Data Belong='MPA'>
+            <Normal ATK="2" MOV="2" />
+            <Enjird ATK="1" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="PUP-02" Icon="InfantryCompany">
+        <Name>日伪二连</Name>
+        <UnitName>PUP.</UnitName>
+        <Data Belong='MPA'>
+            <Normal ATK="1" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="PUP-03" Icon="InfantryCompany">
+        <Name>日伪三连</Name>
+        <UnitName>PUP.</UnitName>
+        <Data Belong='MPA'>
+            <Normal ATK="1" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="PUP-04" Icon="InfantryCompany">
+        <Name>日伪四连</Name>
+        <UnitName>PUP.</UnitName>
+        <Data Belong='MPA'>
+            <Normal ATK="1" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+</PieceInfo>

@@ -1,0 +1,2873 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f74f11a8447a524cbe116c416fb5f55, type: 3}
+  m_Name: MapData
+  m_EditorClassIdentifier: 
+  width: 20
+  height: 20
+  mapItemDataList:
+  - m_position: {x: 0, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 3
+  - m_position: {x: -3, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 3
+  - m_position: {x: -3, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 3
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+  - m_position: {x: -2, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+  - m_position: {x: -3, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: -2, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: -5, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: 8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plateau
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_LackTree
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_LackTree
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_LackTree
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_LackTree
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_LackTree
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+  - m_position: {x: 5, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_LackTree
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 8, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 7, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 6, y: 3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 7, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+  - m_position: {x: 9, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 3
+  - m_position: {x: 5, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+  - m_position: {x: 6, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+  - m_position: {x: 3, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Forest
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+  - m_position: {x: 3, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 4
+  - m_position: {x: 6, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 1, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 2, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 3, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 1
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 4, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 5, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 6, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 7, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+  - m_position: {x: 8, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: 7, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 5
+    - Type: 3
+      TerrainId: Road
+      TerrainType: 2
+      ConnectDirection: 2
+  - m_position: {x: -5, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Hill
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: 0}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -1}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -2}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -3}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Mountain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_Plain
+      TerrainType: 0
+      ConnectDirection: 0
+    - Type: 2
+      TerrainId: PC_Desert
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -10, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -4}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -5}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -6}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 9, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -7}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -9, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -8, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterShallow
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -7, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -6, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -5, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -4, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -3, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -2, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: -1, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -8}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -9}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 1, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 0, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 2, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 3, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 4, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 5, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 6, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 8, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0
+  - m_position: {x: 7, y: -10}
+    m_terrainDataList:
+    - Type: 1
+      TerrainId: LS_WaterDeep
+      TerrainType: 0
+      ConnectDirection: 0

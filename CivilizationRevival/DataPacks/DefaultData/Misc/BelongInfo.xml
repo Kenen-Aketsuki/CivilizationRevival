@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE BelongInfo SYSTEM "../../TemplatePack/Misc/BelongInfo.dtd">
+
+<!-- <!ATTLIST Data Belong (CRA|NRA|MPA|IJA) #REQUIRED> -->
+<BelongInfo>
+    <Belong Id="CRA">
+        <Name>中国工农红军</Name>
+        <ColorsNormal Foreground="#FFFFFFFF" Background="#FF0000FF" Important="#990000FF" />
+        <ColorsEnjird Foreground="#FFFFFFFF" Background="#FF99CCFF" Important="#99000000" />
+    </Belong>
+    <Belong Id="NRA">
+        <Name>国民革命军</Name>
+        <ColorsNormal Foreground="#FFFFFFFF" Background="#3333FFFF" Important="#333399FF" />
+        <ColorsEnjird Foreground="#FFFFFFFF" Background="#3399FFFF" Important="#33339900" />
+    </Belong>
+    <Belong Id="MPA">
+        <Name>伪满洲国军</Name>
+        <ColorsNormal Foreground="#FFFFFFFF" Background="#8B4513FF" Important="#FFFFFFFF" />
+        <ColorsEnjird Foreground="#FFFFFFFF" Background="#DEB887FF" Important="#FFFFFF00" />
+    </Belong>
+    <Belong Id="IJA">
+        <Name>日本帝国陆军</Name>
+        <ColorsNormal Foreground="#990000FF" Background="#FFFFFFFF" Important="#FFFFFFFF" />
+        <ColorsEnjird Foreground="#990000FF" Background="#FFFFFFFF" Important="#FFFFFF00" />
+    </Belong>
+</BelongInfo>

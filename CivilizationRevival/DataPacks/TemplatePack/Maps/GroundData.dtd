@@ -1,0 +1,18 @@
+<!-- 地图地形 -->
+<!ELEMENT GroundData (Ground+)>
+
+<!ELEMENT Ground (Name,MoveCost,DefenceFix,MapLevel)>
+<!-- 唯一标识id -->
+<!ATTLIST Ground Id ID #REQUIRED>
+<!-- 是否为边 -->
+<!ATTLIST Ground atSide CDATA #REQUIRED>
+
+<!-- 名称 -->
+<!ELEMENT Name (#PCDATA)>
+<!-- 进入消耗 -->
+<!ELEMENT MoveCost (#PCDATA)>
+<!-- 名称 -->
+<!ELEMENT DefenceFix (#PCDATA)>
+
+<!-- 地图层级 用于划定地块显示的地图层 -->
+<!ELEMENT MapLevel (#PCDATA)>

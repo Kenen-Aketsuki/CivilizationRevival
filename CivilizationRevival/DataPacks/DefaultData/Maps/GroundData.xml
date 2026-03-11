@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE GroundData SYSTEM "../../TemplatePack/Maps/GroundData.dtd">
+<GroundData>
+    <Ground Id="Plain" atSide="false">
+        <Name>平原</Name>
+        <MoveCost>1</MoveCost>
+        <DefenceFix>0</DefenceFix>
+        <MapLevel>Terrain</MapLevel>
+    </Ground>
+    <Ground Id="Muntain_1" atSide="false">
+        <Name>一级山地</Name>
+        <MoveCost>2</MoveCost>
+        <DefenceFix>1</DefenceFix>
+        <MapLevel>Terrain</MapLevel>
+    </Ground>
+    <Ground Id="Muntain_2" atSide="false">
+        <Name>二级山地</Name>
+        <MoveCost>3</MoveCost>
+        <DefenceFix>2</DefenceFix>
+        <MapLevel>Terrain</MapLevel>
+    </Ground>
+    <Ground Id="Muntain_3" atSide="false">
+        <Name>三级山地</Name>
+        <MoveCost>4</MoveCost>
+        <DefenceFix>3</DefenceFix>
+        <MapLevel>Terrain</MapLevel>
+    </Ground>
+    <Ground Id="Village" atSide="false">
+        <Name>村庄</Name>
+        <MoveCost>0</MoveCost>
+        <DefenceFix>1</DefenceFix>
+        <MapLevel>Facility</MapLevel>
+    </Ground>
+    <Ground Id="Road" atSide="true">
+        <Name>道路</Name>
+        <MoveCost>-10</MoveCost>
+        <DefenceFix>0</DefenceFix>
+        <MapLevel>Facility</MapLevel>
+    </Ground>
+    <Ground Id="Town" atSide="false">
+        <Name>县城</Name>
+        <MoveCost>100</MoveCost>
+        <DefenceFix>0</DefenceFix>
+        <MapLevel>Facility</MapLevel>
+    </Ground>
+    <Ground Id="Town_Inside" atSide="false">
+        <Name>县城内部</Name>
+        <MoveCost>1</MoveCost>
+        <DefenceFix>1</DefenceFix>
+        <MapLevel>Terrain</MapLevel>
+    </Ground>
+</GroundData>

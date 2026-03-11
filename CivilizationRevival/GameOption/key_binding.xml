@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KeyBoardData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Bindings>
+    <DicItem Key="Demo.Camera.MoveUp">
+      <KeyCode>W</KeyCode>
+    </DicItem>
+    <DicItem Key="Demo.Camera.MoveDown">
+      <KeyCode>S</KeyCode>
+    </DicItem>
+    <DicItem Key="Demo.Camera.MoveLeft">
+      <KeyCode>A</KeyCode>
+    </DicItem>
+    <DicItem Key="Demo.Camera.MoveRight">
+      <KeyCode>D</KeyCode>
+    </DicItem>
+    <DicItem Key="Demo.Camera.MoveSpeedUp">
+      <KeyCode>LeftShift</KeyCode>
+    </DicItem>
+  </Bindings>
+</KeyBoardData>

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 115bfbf88f3715c4a874c7b46e7494ae, type: 3}
+  m_Name: HeavyCavalry
+  m_EditorClassIdentifier: 
+  Id: HeavyCavalry
+  Name: "\u91CD\u9A91\u5175"
+  ComponentConfigs:
+  - rid: 8671818717060399107
+  - rid: 8671818717060399108
+  - rid: 8671818717060399109
+  - rid: 3861318889632694273
+  references:
+    version: 2
+    RefIds:
+    - rid: 3861318889632694273
+      type: {class: PieceComBasic, ns: Cfg, asm: Assembly-CSharp}
+      data:
+        HP: 500
+        HEL: 10
+    - rid: 8671818717060399107
+      type: {class: PieceComMove, ns: Cfg, asm: Assembly-CSharp}
+      data:
+        MOV: 8
+    - rid: 8671818717060399108
+      type: {class: PieceComEquipment, ns: Cfg, asm: Assembly-CSharp}
+      data:
+        EquipmentTypes: 0000000001000000
+    - rid: 8671818717060399109
+      type: {class: PieceComBattle, ns: Cfg, asm: Assembly-CSharp}
+      data:
+        BEFT: 100
+        RANGE: 1
+        MFD: 2
+        ZOC: 1

@@ -1,0 +1,24 @@
+<!ELEMENT BelongInfo (Belong+)>
+
+<!ELEMENT Belong (Name,ColorsNormal,ColorsEnjird)>
+<!-- 阵营ID，唯一标识-->
+<!ATTLIST Belong Id ID #REQUIRED>
+
+<!-- 阵营名称 -->
+<!ELEMENT Name (#PCDATA)>
+<!-- 颜色配置, 使用16进制颜色码, 包含Alpha通道-->
+<!ELEMENT ColorsNormal EMPTY>
+<!-- 前景色 -->
+<!ATTLIST ColorsNormal Foreground CDATA #REQUIRED>
+<!-- 背景色 -->
+<!ATTLIST ColorsNormal Background CDATA #REQUIRED>
+<!-- 重要部队色带 -->
+<!ATTLIST ColorsNormal Important CDATA #REQUIRED>
+
+<!ELEMENT ColorsEnjird EMPTY>
+<!-- 前景色 -->
+<!ATTLIST ColorsEnjird Foreground CDATA #REQUIRED>
+<!-- 背景色 -->
+<!ATTLIST ColorsEnjird Background CDATA #REQUIRED>
+<!-- 重要部队色带 -->
+<!ATTLIST ColorsEnjird Important CDATA #REQUIRED>

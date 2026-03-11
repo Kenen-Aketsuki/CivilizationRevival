@@ -1,0 +1,2 @@
+<!ELEMENT MapData (Map+)>
+<!ELEMENT Map (#PCDATA)>

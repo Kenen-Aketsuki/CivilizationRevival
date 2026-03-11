@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PieceInfo SYSTEM "../../TemplatePack/Pieces/PieceInfo.dtd">
+<!-- 国军 -->
+<PieceInfo>
+    <Piece Id="CRA-358" Icon="InfantryRegiment">
+        <Name>国军358团</Name>
+        <UnitName>358</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="6" MOV="3" />
+            <Enjird ATK="3" MOV="2" />
+            <StackValue>2</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="CRA-217" Icon="InfantryRegiment">
+        <Name>国军217团</Name>
+        <UnitName>217</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="5" MOV="3" />
+            <Enjird ATK="3" MOV="1" />
+            <StackValue>2</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="CRA-321" Icon="InfantryRegiment">
+        <Name>国军321团</Name>
+        <UnitName>321</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="4" MOV="3" />
+            <Enjird ATK="2" MOV="1" />
+            <StackValue>2</StackValue>
+        </Data>
+    </Piece>
+</PieceInfo>

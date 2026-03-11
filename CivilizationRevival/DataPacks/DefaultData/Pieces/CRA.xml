@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PieceInfo SYSTEM "../../TemplatePack/Pieces/PieceInfo.dtd">
+<!-- 共军 -->
+<PieceInfo>
+    <Piece Id="N1" Icon="InfantryRegiment">
+        <Name>新一团</Name>
+        <UnitName>N1</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="5" MOV="4" />
+            <Enjird ATK="3" MOV="2" />
+            <StackValue>2</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="N2" Icon="InfantryRegiment">
+        <Name>新二团</Name>
+        <UnitName>N2</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="5" MOV="4" />
+            <Enjird ATK="3" MOV="2" />
+            <StackValue>2</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="IND-1" Icon="InfantryBattalion">
+        <Name>独立团一营</Name>
+        <UnitName>IND</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="4" MOV="4" />
+            <Enjird ATK="2" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="IND-2" Icon="InfantryBattalion">
+        <Name>独立团二营</Name>
+        <UnitName>IND</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="4" MOV="4" />
+            <Enjird ATK="2" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="IND-3" Icon="InfantryBattalion">
+        <Name>独立团三营</Name>
+        <UnitName>IND</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="4" MOV="4" />
+            <Enjird ATK="2" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="IND-01" Icon="InfantryCompany">
+        <Name>独立团一连</Name>
+        <UnitName>IND</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="2" MOV="4" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="IND-02" Icon="InfantryCompany">
+        <Name>独立团二连</Name>
+        <UnitName>IND</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="2" MOV="4" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="IND-ART" Icon="Artillery">
+        <Name>独立团炮兵</Name>
+        <UnitName>IND</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="2" MOV="4" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="County-1" Icon="PawnSquad">
+        <Name>游击队</Name>
+        <UnitName>County</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="1" MOV="4" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="County-2" Icon="PawnSquad">
+        <Name>游击队</Name>
+        <UnitName>County</UnitName>
+        <Data Belong='CRA'>
+            <Normal ATK="1" MOV="4" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="District-1" Icon="PawnSquad">
+        <Name>游击队</Name>
+        <UnitName>District</UnitName>
+        <Data Belong='CRA' DefenceOnly="true">
+            <Normal ATK="1" MOV="3" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="District-2" Icon="PawnSquad">
+        <Name>游击队</Name>
+        <UnitName>District</UnitName>
+        <Data Belong='CRA' DefenceOnly="true">
+            <Normal ATK="1" MOV="3" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+</PieceInfo>

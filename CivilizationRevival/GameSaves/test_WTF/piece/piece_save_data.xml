@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PieceSaveData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PieceSaveItems>
+    <DicItem Key="203529088583860224">
+      <PieceSaveDataItem PieceId="203529088583860224">
+        <PieceCompSaveItems>
+          <DicItem Key="Basic">
+            <BasePieceCompSaveData xsi:type="PieceBasicSaveData">
+              <Position x="0" y="0" z="0" />
+              <PieceType>Infentry</PieceType>
+              <DisplayName />
+              <CurHP>500</CurHP>
+              <Belonging>0</Belonging>
+            </BasePieceCompSaveData>
+          </DicItem>
+          <DicItem Key="Move">
+            <BasePieceCompSaveData xsi:type="PieceComMoveSaveData">
+              <CurMOV>4</CurMOV>
+            </BasePieceCompSaveData>
+          </DicItem>
+          <DicItem Key="Equipment">
+            <BasePieceCompSaveData xsi:type="PieceEquipmentSaveData">
+              <EquippedItems />
+            </BasePieceCompSaveData>
+          </DicItem>
+          <DicItem Key="Battle">
+            <BasePieceCompSaveData xsi:type="PieceBattleSaveData" />
+          </DicItem>
+        </PieceCompSaveItems>
+      </PieceSaveDataItem>
+    </DicItem>
+  </PieceSaveItems>
+</PieceSaveData>

@@ -1,0 +1,16 @@
+<!ELEMENT packInfo (name,author,version,description)>
+<!-- 数据包的唯一标识ID-->
+<!ATTLIST packInfo id ID #REQUIRED>
+
+
+<!-- 数据包名称 -->
+<!ELEMENT name (#PCDATA)>
+
+<!-- 作者 -->
+<!ELEMENT author (#PCDATA)>
+
+<!-- 数据包版本 -->
+<!ELEMENT version (#PCDATA)>
+
+<!-- 数据包描述 -->
+<!ELEMENT description (#PCDATA)>

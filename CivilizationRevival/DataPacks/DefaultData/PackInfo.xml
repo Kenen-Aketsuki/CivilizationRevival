@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE packInfo SYSTEM "../TemplatePack/PackInfo.dtd">
+<packInfo id="DefaultPack">
+    <name>默认数据包</name>
+    <author>轩辕明月</author>
+    <version>11.45.14</version>
+    <description>这是默认的数据包（雾），核心数据包丢失会读这个，这个再丢了就……寄！\n其中包含预开发游戏的内容</description>
+</packInfo>

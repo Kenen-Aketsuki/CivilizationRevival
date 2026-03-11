@@ -1,0 +1,33 @@
+<!ELEMENT PieceInfo (Piece+)>
+
+<!ELEMENT Piece (Name,UnitName,Data)>
+<!-- 棋子的ID 全局唯一 -->
+<!ATTLIST Piece Id  ID #REQUIRED>
+<!-- 棋子的图标，主要是兵种标识-->
+<!ATTLIST Piece Icon  CDATA #REQUIRED>
+
+<!-- 部队的名称 -->
+<!ELEMENT Name (#PCDATA)>
+
+<!-- 部队番号 -->
+<!ELEMENT UnitName (#PCDATA)>
+
+<!-- 数据 -->
+<!ELEMENT Data (Normal,Enjird?,StackValue)>
+<!-- 是否只能进行防御，默认可攻可防 -->
+<!ATTLIST Data DefenceOnly  CDATA #IMPLIED>
+<!-- 所属 -->
+<!ATTLIST Data Belong CDATA #REQUIRED>
+
+<!-- 正常状态 -->
+<!ELEMENT Normal EMPTY>
+<!ATTLIST Normal ATK  CDATA #REQUIRED>
+<!ATTLIST Normal MOV  CDATA #REQUIRED>
+
+<!-- 重创状态 -->
+<!ELEMENT Enjird EMPTY>
+<!ATTLIST Enjird ATK  CDATA #REQUIRED>
+<!ATTLIST Enjird MOV  CDATA #REQUIRED>
+
+<!-- 堆叠值 -->
+<!ELEMENT StackValue (#PCDATA)>

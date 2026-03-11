@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE PieceInfo SYSTEM "../../TemplatePack/Pieces/PieceInfo.dtd">
+<!-- 日军 -->
+<PieceInfo>
+    <Piece Id="Rein-1" Icon="InfantryRegiment">
+        <Name>日陆战一团</Name>
+        <UnitName>Rein.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="9" MOV="4" />
+            <Enjird ATK="5" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="Rein-2" Icon="InfantryRegiment">
+        <Name>日陆战二团</Name>
+        <UnitName>Rein.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="9" MOV="4" />
+            <Enjird ATK="5" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="Rein-3" Icon="InfantryRegiment">
+        <Name>日陆战三团</Name>
+        <UnitName>Rein.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="9" MOV="4" />
+            <Enjird ATK="5" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="Rein-4" Icon="InfantryRegiment">
+        <Name>日陆战四团</Name>
+        <UnitName>Rein.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="9" MOV="4" />
+            <Enjird ATK="5" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="Rein-01" Icon="InfantryBattalion">
+        <Name>日陆战营</Name>
+        <UnitName>Rein.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="4" MOV="4" />
+            <Enjird ATK="2" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="Rein-CAV" Icon="Cavalry">
+        <Name>日陆骑连</Name>
+        <UnitName>Rein.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="2" MOV="8" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+
+    <Piece Id="Comd" Icon="InfantrySection">
+        <Name>山本特别挺进队</Name>
+        <UnitName>Comd.</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="4" MOV="5" />
+            <Enjird ATK="2" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="MP" Icon="MPPlatoon">
+        <Name>日本宪兵</Name>
+        <UnitName>MP</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="1" MOV="4" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    <Piece Id="Station" Icon="InfantryCompany">
+        <Name>日陆战连</Name>
+        <UnitName>Station</UnitName>
+        <Data Belong='IJA'>
+            <Normal ATK="3" MOV="4" />
+            <Enjird ATK="2" MOV="2" />
+            <StackValue>1</StackValue>
+        </Data>
+    </Piece>
+    
+</PieceInfo>

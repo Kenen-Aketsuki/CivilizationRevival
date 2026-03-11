@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE MapLayers SYSTEM "../../TemplatePack/Maps/MapLayer.dtd">
+<MapLayers>
+    <Layer>Terrain</Layer>
+    <Layer>Facility</Layer>
+    <Layer>Zone</Layer>
+</MapLayers>
